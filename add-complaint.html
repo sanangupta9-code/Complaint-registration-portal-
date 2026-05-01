@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File a Complaint - complaint portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="logo-icon">📝</span>
+            <h1>complaint portal</h1>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="add-complaint.html" class="btn-primary active">File a Complaint</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="form-wrapper">
+            <header class="form-header">
+                <h2>Submit a New Complaint</h2>
+                <p>Please fill out the details below so we can assist you better.</p>
+            </header>
+
+            <form id="complaint-form" class="glass-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="fatherName">Father's Name</label>
+                    <input type="text" id="fatherName" name="fatherName" required placeholder="Enter father's name">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="city">City</label>
+                        <input type="text" id="city" name="city" required placeholder="Enter your city">
+                    </div>
+
+                    <div class="form-group half">
+                        <label for="mobile">Mobile Number</label>
+                        <input type="tel" id="mobile" name="mobile" required pattern="[0-9]{10}"
+                            placeholder="10-digit mobile number">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="complaint">Complaint Details</label>
+                    <textarea id="complaint" name="complaint" rows="5" required
+                        placeholder="Describe your issue in detail..."></textarea>
+                    <button type="button" id="btn-generate-ai" class="btn-ai mt-3">
+                        ✨ Get Follow-up Question
+                    </button>
+                </div>
+
+                <div id="ai-section" class="ai-section form-group">
+                    <p id="ai-question" class="ai-question-text">Generating question...</p>
+                    <input type="text" id="ai-answer" name="ai-answer" placeholder="Your answer...">
+                </div>
+
+                <button type="submit" id="btn-submit" class="btn-submit">Submit Complaint</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Complaint Portal. All rights reserved.</p>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Complaint registered successfully!</div>
+
+    <script type="importmap">
+        {
+          "imports": {
+            "@google/genai": "https://esm.run/@google/genai"
+          }
+        }
+    </script>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>

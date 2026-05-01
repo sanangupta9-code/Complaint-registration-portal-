@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Registration Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="logo-icon">📝</span>
+            <h1>complaint portal</h1>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="add-complaint.html" class="btn-primary">File a Complaint</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="page-header">
+            <h2>Recent Complaints</h2>
+            <p>Transparency and quick resolution for a better community.</p>
+        </header>
+
+        <div id="complaints-container" class="complaints-grid">
+            <!-- Complaint cards will be injected here by JS -->
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Complaint Portal. All rights reserved.</p>
+    </footer>
+
+    <script type="importmap">
+        {
+          "imports": {
+            "@google/genai": "https://esm.run/@google/genai"
+          }
+        }
+    </script>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
